@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A Letter for You</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Handwritten Font -->
+<link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+
+<style>
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(circle at center, #3b2f2f, #1a0f0f);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* Paper */
+.letter {
+  background:
+    radial-gradient(circle at top left, rgba(255,255,255,0.25), transparent 40%),
+    radial-gradient(circle at bottom right, rgba(0,0,0,0.15), transparent 40%),
+    linear-gradient(135deg, #f3e0c2, #e2c89c);
+  max-width: 650px;
+  padding: 50px 45px;
+  font-family: 'Allura', cursive;
+  font-size: 28px;
+  line-height: 1.7;
+  color: #4b2e1e;
+  position: relative;
+  border-radius: 6px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+}
+
+/* Burnt edges */
+.letter::before {
+  content: "";
+  position: absolute;
+  inset: -15px;
+  background:
+    radial-gradient(circle, transparent 60%, rgba(50,20,10,0.8) 100%);
+  filter: blur(10px);
+  z-index: -1;
+}
+
+.letter::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 3px solid rgba(120,60,30,0.35);
+  pointer-events: none;
+}
+
+/* Title */
+.letter h1 {
+  font-size: 40px;
+  margin-bottom: 25px;
+  font-weight: normal;
+}
+
+/* Paragraphs */
+.letter p {
+  margin-bottom: 22px;
+}
+
+/* Signature */
+.sign {
+  margin-top: 35px;
+  text-align: right;
+  font-size: 30px;
+}
+
+/* Small animation (breathing paper) */
+@keyframes breathe {
+  from { transform: scale(1); }
+  to { transform: scale(1.01); }
+}
+
+.letter {
+  animation: breathe 6s ease-in-out infinite alternate;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .letter {
+    font-size: 24px;
+    padding: 35px 30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="letter">
+
+<h1>Dear Sonia,</h1>
+
+<p>
+Some days don’t need noise,  
+they just need honesty.
+</p>
+
+<p>
+I don’t know if you realize this,  
+but you have a calm about you —  
+the kind that makes things feel lighter  
+without even trying.
+</p>
+
+<p>
+Time changes people, moments fade,  
+but some feelings stay simple.  
+Not loud. Not demanding.  
+Just quietly present.
+</p>
+
+<p>
+This letter isn’t about expectations,  
+or promises,  
+or anything heavy.
+</p>
+
+<p>
+It’s just a small reminder —  
+that someone out there  
+is always wishing you well,  
+cheering for you in silence,  
+and hoping life is gentle with you.
+</p>
+
+<p>
+May this year bring you peace,  
+small joys,  
+and reasons to smile  
+when you least expect them.
+</p>
+
+<p class="sign">
+— Always on your side 🌸
+</p>
+
+</div>
+
+</body>
+</html>

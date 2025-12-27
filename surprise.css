@@ -1,0 +1,62 @@
+body {
+background: linear-gradient(135deg,#ffd6e8,#fff0f5);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Poppins;
+}
+
+.card {
+background: rgba(255,182,193,0.35);
+padding: 40px;
+border-radius: 30px;
+text-align:center;
+}
+
+.cake {
+position: relative;
+margin: 30px auto;
+width: 120px;
+}
+
+.cake-body {
+font-size: 90px;
+}
+
+.candle {
+position:absolute;
+top:-35px;
+left:50%;
+transform:translateX(-50%);
+width:10px;
+height:30px;
+background:white;
+border-radius:5px;
+}
+
+.flame {
+position:absolute;
+top:-15px;
+left:50%;
+transform:translateX(-50%);
+width:14px;
+height:14px;
+background:orange;
+border-radius:50%;
+animation:flicker 0.6s infinite alternate;
+}
+
+@keyframes flicker {
+from {transform:translateX(-50%) scale(1);}
+to {transform:translateX(-50%) scale(1.2);}
+}
+
+button {
+padding:12px 28px;
+border:none;
+border-radius:30px;
+background:#ff69b4;
+color:white;
+cursor:pointer;
+}

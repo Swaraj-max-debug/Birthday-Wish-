@@ -1,0 +1,79 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body {
+background: linear-gradient(135deg, #ffd6e8, #fff0f5);
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+overflow: hidden;
+}
+
+canvas {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+pointer-events: none;
+}
+
+.card {
+background: rgba(255,182,193,0.35);
+backdrop-filter: blur(12px);
+padding: 35px;
+border-radius: 25px;
+max-width: 420px;
+text-align: center;
+z-index: 2;
+}
+
+h1 { color: #ff69b4; }
+h2 { color: #ff85c1; margin-bottom: 15px; }
+
+.text {
+color: white;
+margin-bottom: 20px;
+}
+
+/* Slideshow */
+.slideshow {
+position: relative;
+height: 260px;
+border-radius: 20px;
+overflow: hidden;
+margin-bottom: 25px;
+}
+
+.slide {
+position: absolute;
+width: 100%;
+height: 100%;
+object-fit: cover;
+opacity: 0;
+transition: opacity 1s;
+}
+
+.slide.active {
+opacity: 1;
+}
+
+button {
+padding: 12px 28px;
+border: none;
+border-radius: 30px;
+background: white;
+color: #ff69b4;
+font-weight: bold;
+cursor: pointer;
+}
+
+#message {
+margin-top: 15px;
+color: white;
+}

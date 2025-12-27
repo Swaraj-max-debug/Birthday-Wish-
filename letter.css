@@ -1,0 +1,40 @@
+body {
+background: linear-gradient(135deg,#fff0f5,#ffe6ee);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Georgia;
+}
+
+.letter {
+background: rgba(255,255,255,0.8);
+padding: 40px;
+border-radius: 25px;
+max-width: 500px;
+}
+
+h1 {
+color:#ff69b4;
+margin-bottom:20px;
+}
+
+p {
+line-height:1.8;
+margin-bottom:15px;
+color:#555;
+}
+
+.sign {
+text-align:right;
+font-weight:bold;
+}
+
+button {
+margin-top:20px;
+padding:10px 25px;
+border:none;
+border-radius:25px;
+background:#ff69b4;
+color:white;
+}
